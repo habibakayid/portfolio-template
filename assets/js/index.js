@@ -580,7 +580,7 @@ document.addEventListener("DOMContentLoaded", function () {
   }
 
 
-  
+
 
   const navLinks = document.querySelectorAll(".nav-links a[href^='#']");
   const sections = [];
@@ -633,6 +633,8 @@ document.addEventListener("DOMContentLoaded", function () {
       }
     }
   }
+
+  
 
   if (sections.length > 0) {
     window.addEventListener("scroll", setActiveNavLink);
