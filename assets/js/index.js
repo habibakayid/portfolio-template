@@ -220,6 +220,8 @@ document.addEventListener("DOMContentLoaded", function () {
       }
     }
 
+
+    
     if (save) {
       localStorage.setItem("selectedColorTheme", theme.name);
     }
